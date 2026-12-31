@@ -1,7 +1,16 @@
-# STS3215 Robot Arm — Raspberry Pi Guide
+# STS3215 5-DOF Robot Arm — Raspberry Pi Guide
+
+![Python](https://img.shields.io/badge/Python-3.10%2B-3776AB?logo=python&logoColor=white)
+![Hardware](https://img.shields.io/badge/Hardware-STS3215_Servos_%2B_ESP32_%2B_Raspberry_Pi-10b981)
+[![Live 3D Simulation](https://img.shields.io/badge/Live_3D_Sim-MuJoCo_Lab-0ea5e9)](https://kelvinchan324.github.io/robot-arm-simulation/)
+[![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
+
+| Physical 3D-Printed 5-DOF Robot Arm | 360° CAD Turntable (Fusion 360) |
+| :---: | :---: |
+| <img src="docs/engg1101-robot-arm.webp" alt="3D-printed ENGG1101 STS3215 5-DOF Robot Arm" height="240"> | <img src="docs/engg1101-arm-spin.gif" alt="ENGG1101 Robot Arm 360-degree CAD turntable" height="240"> |
 
 Use these five Python programs to read, move and record a real robot arm with
-**STS3215 servos and a Waveshare ESP32 controller** connected to a Raspberry Pi by USB.
+**STS3215 servos and a Waveshare ESP32 controller** connected to a Raspberry Pi by USB. Designed for **HKU ENGG1101** (*ROBOARM Contest: Domination of the Nine Squares*) by [Kelvin Chan Chi Kit](https://kelvinchanchikit.com/).
 
 ## Which repository should I use?
 
