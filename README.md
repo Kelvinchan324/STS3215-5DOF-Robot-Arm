@@ -1,9 +1,19 @@
+<div align="center">
+
 # STS3215 5-DOF Robot Arm — Raspberry Pi Guide
 
-![Python](https://img.shields.io/badge/Python-3.10%2B-3776AB?logo=python&logoColor=white)
-![Hardware](https://img.shields.io/badge/Hardware-STS3215_Servos_%2B_ESP32_%2B_Raspberry_Pi-10b981)
-[![Live 3D Simulation](https://img.shields.io/badge/Live_3D_Sim-MuJoCo_Lab-0ea5e9)](https://kelvinchan324.github.io/robot-arm-simulation/)
-[![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
+*Custom 3D-printed 5-DOF desktop robot arm, Python servo exercises, and hardware bring-up guide for HKU ENGG1101.*
+
+[![LIVE 3D SIM](https://img.shields.io/badge/LIVE%203D%20SIM-MUJOCO%20WEB%20LAB-0EA5E9?style=for-the-badge&logo=googlechrome&logoColor=white)](https://kelvinchan324.github.io/robot-arm-simulation/)
+[![ROBOARM CONTEST](https://img.shields.io/badge/ROBOARM%20CONTEST-2026%2F27-EF4444?style=for-the-badge)](https://kelvinchan324.github.io/ENGG1101-ROBOARM-Contest/)
+<br/>
+[![HARDWARE](https://img.shields.io/badge/HARDWARE-STS3215%20%C2%B7%20ESP32%20%C2%B7%20PI-10B981?style=for-the-badge&logo=raspberrypi&logoColor=white)](#1-clone-both-repositories-onto-your-raspberry-pi)
+[![PYTHON](https://img.shields.io/badge/PYTHON-3.10%2B-3776AB?style=for-the-badge&logo=python&logoColor=white)](#2-set-up-the-python-exercises)
+[![LICENSE](https://img.shields.io/badge/LICENSE-MIT-3B82F6?style=for-the-badge)](LICENSE)
+
+</div>
+
+---
 
 | Physical 3D-Printed 5-DOF Robot Arm | 360° CAD Turntable (Fusion 360) |
 | :---: | :---: |
